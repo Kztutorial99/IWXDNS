@@ -1,6 +1,6 @@
 import { useEffect, useState, useCallback } from 'react';
 
-const DOH_URL = process.env.NEXT_PUBLIC_DOH_URL || 'https://dns.kztutorial.site/dns-query';
+const DOH_URL = process.env.NEXT_PUBLIC_DOH_URL || 'https://iwxdns.vercel.app/api/dns-query';
 
 function Badge({ blocked }) {
   return blocked ? (

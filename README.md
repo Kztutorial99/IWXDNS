@@ -16,7 +16,7 @@ DNS-over-HTTPS pribadi dengan fitur pemblokiran iklan, malware, dan konten dewas
 ## 🔗 Endpoint DoH
 
 ```
-https://dns.kztutorial.site/dns-query
+https://iwxdns.vercel.app/api/dns-query
 ```
 
 ### Cara pakai di Android
@@ -24,7 +24,7 @@ https://dns.kztutorial.site/dns-query
 **Android 13+ (DoH native):**
 1. Settings → Network & Internet → Private DNS
 2. Pilih "Private DNS provider hostname"
-3. Masukkan: `dns.kztutorial.site`
+3. Masukkan: `iwxdns.vercel.app`
 
 **Aplikasi pendukung:**
 - [AdGuard for Android](https://adguard.com/adguard-android/overview.html) — masukkan URL DoH di settings
@@ -58,10 +58,7 @@ vercel --prod
 
 Di Vercel dashboard → Settings → Domains → tambahkan `dns.kztutorial.site`
 
-Lalu di DNS provider tambahkan CNAME:
-```
-dns  →  cname.vercel-dns.com
-```
+Vercel akan memberikan URL production otomatis `iwxdns.vercel.app`.
 
 ## ⚙️ Custom Blocklist
 
