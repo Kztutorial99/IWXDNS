@@ -1,0 +1,4 @@
+# Custom Blocklist — satu domain per baris
+# Contoh:
+# tiktok.com
+# doubleclick.net

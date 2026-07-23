@@ -1,0 +1,4 @@
+# Custom Allowlist (whitelist) — satu domain per baris
+# Domain di sini tidak akan diblokir meskipun ada di blocklist
+# Contoh:
+# safe.example.com

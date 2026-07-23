@@ -1,0 +1,17 @@
+{
+  "functions": {
+    "pages/api/dns-query.js": {
+      "maxDuration": 10
+    }
+  },
+  "headers": [
+    {
+      "source": "/api/dns-query",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Access-Control-Allow-Methods", "value": "GET, POST, OPTIONS" },
+        { "key": "Cache-Control", "value": "no-store" }
+      ]
+    }
+  ]
+}
